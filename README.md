@@ -84,3 +84,6 @@ Execution makes the difference.
 ---
 
 📌 *This repository evolves as I evolve.*
+
+## VPS Development
+Managed from my Ubuntu VPS using OpenCode.
